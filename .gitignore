@@ -1,0 +1,11 @@
+*.zip
+*.docx
+.env
+.env.local
+.env.*.local
+.env.example
+node_modules
+.next
+.vercel
+.DS_Store
+*.log
